@@ -1,6 +1,6 @@
 # Game Plan (Working Document)
 
-> **Status:** Draft 13 (consistency pass). The plan now matches everything we have decided: the game is **stylised**, the engine is **Unity (URP)** with **Blender** for modelling, and your **laptop plus your friend's RTX 5060 PC** are the machines (section 13, rewritten). Raaid-1's **look, face and ages** (22 and clean-shaven in Edition 1, 28 with the beard in Chapter 1) are recorded from your concept art (section 4). **Chapter 1 is fully drafted** in **section 6B** (the Quorum, the Rope, the women, Meher, the trail). A **progress block** was added to the roadmap (section 15). Earlier drafts added the clone-creation canon, Raaid-1's cover life, the secret-hideout rule, the watcher-only original, the twin-paradox age gap, and mission design (section 6A).
+> **Status:** Draft 14 (2026-12-25, Edition 1 story rewrite). The story of **Sever: 0.E** was rebuilt with the owner: see section 6 and `STORY_EDITION1.md`. Chapter 1 (section 6B) is **not** rewritten yet: see its fit notes. **Before that (Draft 13):** The plan now matches everything we have decided: the game is **stylised**, the engine is **Unity (URP)** with **Blender** for modelling, and your **laptop plus your friend's RTX 5060 PC** are the machines (section 13, rewritten). Raaid-1's **look, face and ages** (22 and clean-shaven in Edition 1, 28 with the beard in Chapter 1) are recorded from your concept art (section 4). **Chapter 1 is fully drafted** in **section 6B** (the Quorum, the Rope, the women, Meher, the trail). A **progress block** was added to the roadmap (section 15). Earlier drafts added the clone-creation canon, Raaid-1's cover life, the secret-hideout rule, the watcher-only original, the twin-paradox age gap, and mission design (section 6A).
 >
 > **How we work:** every time you suggest something, I add it, enhance it, and update this file. Your words stay as **[CANON]**. My additions stay **[PROPOSED]** until you approve them.
 >
@@ -52,7 +52,7 @@ A **cinematic, story-driven 3D game saga** that plays like a movie, or like a lo
 > **Changed from the last draft [CANON, your latest note]:** the original Raaid's appearance and the big fight moved from **Chapter 1 to Chapter 2**. Chapter 1 is now the chapter of questions, discoveries and the hunt for Raaid-1. **[OPEN]** Please confirm this reading (question 1 in section 14).
 
 ### The bridge from Edition 1 to Chapter 1 [PROPOSED]
-You said Raaid-1 ends Edition 1 as controller of Earth, and that in Chapter 1 he is hunted by powerful forces who find his hideout. Both can be true if Edition 1 does **not** destroy every power on Earth. My suggestion: at the end of Edition 1 the visible authorities are gone, but **the Concord's inner circle survives, scattered** (Act 5). In Chapter 1 they regroup, and the hunt for him becomes **the world's** hunt, which is how the hideout finally gets found. **Updated with your new description:** the survivors join the villains he left alive and the pawns he turned, and together they become **the Quorum** (section 6B). Raaid-1 ends Edition 1 as controller of Earth, so the Golden Days of Chapter 1 are simply his rule at rest, and the collapse is the world taking it back.
+You said Raaid-1 ends Edition 1 as controller of Earth, and that in Chapter 1 he is hunted by powerful forces who find his hideout. Both can be true if Edition 1 does **not** destroy every power on Earth. **[PROPOSED]** At the end of Edition 1 he holds the five world Chairs, but many people he used or left alive remain (see the epilogue in `STORY_EDITION1.md`). In Chapter 1 they regroup, and the hunt for him becomes **the world's** hunt, which is how the hideout finally gets found. **Updated with your new description:** the survivors join the villains he left alive and the pawns he turned, and together they become **the Quorum** (section 6B). Raaid-1 ends Edition 1 as controller of Earth, so the Golden Days of Chapter 1 are simply his rule at rest, and the collapse is the world taking it back.
 
 ### Two timelines
 
@@ -105,6 +105,7 @@ The series is called **Sever**. Every game's full title is `Sever: N.L`. **N is 
 - **That is why he never asked or thought about his identity.** The original Raaid arranged this.
 - At a certain age (**maybe 8**) he **left the orphanage**, as his nature would have it, and started **living by himself**. He **built his hideout**.
 - **The hideout was chosen and built by Raaid-1 himself, and so was the secret control room below the swimming pool.** The original did not interfere. A man like Raaid-1 would never stay in a place someone handed him: he would ask whose it was and how he got there.
+- [CANON, 2026-12-25] He earns his living as a **developer and graphic designer**. He is not a mechanic.
 
 ### Open point: the orphanage versus "injected memories" [OPEN]
 Earlier you said the clones carry **injected memories** so they never ask about themselves. Your new note says the reason Raaid-1 never asks is the **orphanage story the original arranged**, and that he grew up as a **newborn in that orphanage**. A newborn who really lives those years has real memories. Three ways to fit both:
@@ -172,12 +173,13 @@ Until you choose, I treat the memory-glitch ideas (flashes of "R-01", an "integr
 #### Freedom and independence: [CANON, my wording]
 - **He hates anyone's authority or influence over him.** He will not take orders from anyone, and he follows **no law**.
 - **That is why he cannot hold a stable job.** He learns a job, outgrows it, and refuses to answer to the boss.
-- **He lives on his own terms:** he **hunts for himself, cooks for himself**, sells things (for example electronics), and takes only work that **gives nobody authority over him**.
+- **He lives on his own terms:** he **hunts for himself, cooks for himself**, sells things (for example designs and software), and takes only work that **gives nobody authority over him**.
 - **He loves business and exchange**, because a trade needs no obedience. He is **independent**: for example, he makes a logo, publishes it online, and strangers buy it.
 - **A loner who dislikes people.** He lives in a **hideout-style house where nobody goes**, deliberately detached.
 - [CANON] **The hideout is secret. Nobody knows where it is.** If anyone sees or follows him there, **he kills them.**
 - [CANON] **He chose it and built it himself.** He would never stay in a place somebody handed him.
-- **He doesn't want to rule.** He becomes a rebel because society and its higher-ups push him. He rises anyway, and beats them one by one.
+- **He doesn't want a crown.** [PROPOSED] In Edition 1 he is pushed at first, and from Act 3 he **chooses** the fight.
+- [CANON, 2026-12-25] His dislike of anyone's rule shows his **character and preference**: he likes to be on his own. It is **not** what drives every event in the story.
 
 #### Heartlessness and violence: [CANON, my wording]
 - **He feels nothing for other people.** If someone were killed in front of him, he would not bother or feel anything.
@@ -239,44 +241,28 @@ Until you choose, I treat the memory-glitch ideas (flashes of "R-01", an "integr
 - **Production note:** the mask and glasses cover most of the face, so the **masked model needs little facial detail**. The **unmasked head**, the face all four clones share, is a **separate, more detailed asset**.
 - **[OPEN]** Do the other clones keep the mask and glasses on their own planets, or does each edition get a new costume (as in section 4's table) and only the face and habits stay?
 
-#### The rule of annoyance: [PROPOSED]
-**Every war Raaid-1 fights starts as an annoyance.** Someone enters his house, orders him, taxes him, or touches him. He removes the annoyance. The annoyance turns out to be connected to something bigger, and the cycle repeats until the only thing left to remove is the world's whole structure of power.
+#### What drives him [PROPOSED]
+Practical things move him first: an unpaid bill, then a threat to his hideout. Then, for the first time in his life, he meets a problem that is really difficult, and he wants to beat it. The **Freedom meter**, the "rule of annoyance" and the retirement attempts were removed on 2026-12-25.
 
 ---
 
-### How much freedom he has, and how much conflict that creates [PROPOSED]
-
-You asked me to use his freedom and his heartlessness to judge how much conflict he would face. Because he feels nothing for anyone, **nobody can hurt him by threatening people he loves.** The only things that can hurt him are attacks on his **freedom**. So the conflict map is built from his freedoms:
-
-| His freedom | How he lives it at the start | What attacks it | How he answers |
-|---|---|---|---|
-| **Space** | A hideout **nobody knows exists** | **Followers**, gangs tracing his business, a tycoon's survey crews, the state | Kills anyone who sees or follows him, then moves against whoever sent them |
-| **Orders** | No boss, no schedule | Employers, "protection" collectors, officials | Refuses. Escalates if pushed. |
-| **Income** | Trade, freelance, hunting | Gangs wanting to own or tax his business, taxes, licences, takeovers of his channels | Undercuts and disrupts them. **This is where the first clashes start** [CANON] |
-| **Secrets** | Inventions known only to him | Intelligence agencies and corporations tracing a product to him | Misdirection, then removal of the tracer |
-| **Body** | Nobody touches him | Police, arrest, prison | Escapes or topples whoever holds the keys |
-| **Law** | He ignores all of it | Courts, police, the military | Outmanoeuvres, then replaces the people who enforce it |
-| **Mind** | He believes he is totally free | **The watcher hidden in the messenger**: someone sees everything he does | He doesn't know. You can't defend what you don't know about. |
-
-> **The irony:** he is free in every way he can see, and **watched** in the one way he cannot. And because the original only watches, everything he does, he does on his own.
-
 ### The escalation ladder [PROPOSED]
 
-| Level | Who is annoyed by him | Why they can't leave him alone |
+| Level | Who comes after him | Why |
 |---|---|---|
-| 1 | A street gang | His anonymous business undercuts theirs, and they want to own the "ghost seller" |
-| 2 | City syndicates | He broke the gang. He is a loose variable. |
-| 3 | Tycoons, politicians, the press | He is outside the system. People who live outside it embarrass it. |
-| 4 | The army and intelligence services | He cannot be controlled, and some of his technology leaks. |
-| 5 | The secret council that rules the world | His technology is decades ahead, and he is sitting on something they want. |
+| 1 | Street gangs | He wiped out their money in one morning |
+| 2 | City syndicates and police | They hunt Boro Shaheb |
+| 3 | A developer and a minister | The minerals under his swamp |
+| 4 | The army and intelligence services | Whoever owns the country owns the swamp |
+| 5 | The Concord's five Chairs | They own what the world cannot live without |
 
 ### How to make a heartless hero work [PROPOSED]
-1. **Stakes are his freedom, not people.** The player feels tension from what he is about to lose, not from who might die.
-2. **His rules are consistent and visible.** No masters. A deal is a deal. He kills when annoyed. He hates mess. The player can predict him and still be surprised.
+1. **Stakes are his home, his secret and the contest, not people.** The player feels tension from what he may lose or fail to beat, not from who might die.
+2. **His rules are consistent and visible.** He likes to be on his own. A deal is a deal. He kills when annoyed. He hates mess. The player can predict him and still be surprised.
 3. **Dark humor and banter.** The contrast between the horror and his one-word answers is the comedy. The messenger's jokes and his irritated comebacks keep the player warm and motivated instead of stuck in cold silence.
 4. **Others carry the emotion.** Villains, Tania and the public react for him. They are afraid, confused or fascinated. **The messenger is the closest thing he has to a heart**: she reacts out loud for him.
 5. **The player has the mercy button.** Raaid defaults to killing. Sparing someone is the surprising choice, and the messenger notices.
-6. **The crack hits hard.** Because he has never wondered about himself, his first real question at the end of Edition 1 lands with full weight.
+6. **The crack comes later.** He never wonders about himself in Edition 1. The first real question belongs to Chapter 1.
 
 ---
 
@@ -347,7 +333,7 @@ Killing the thief splashes blood on him, so **he has to wash again**. That is th
 **1. The cold open's timeline.** I read your order as a loop on a single day:
 - **The wake-up and pool jump** are from the **next morning** (the end of the first day).
 - **The rewind** travels back through that day: **he washes his hands**, and **three strangers lie dead** in a rain-soaked dead end near the Docks. The player doesn't yet know why.
-- **Who those men were [PROPOSED]:** three of Jamal Molla's men who tailed him from a buyer meeting. He led them into the dead end and killed them, then cleaned up, and then the thief bumped him. **Nobody follows him home [CANON].** The killings also look pointless, but they are **the first step of a plan** the player won't understand yet (section 6A).
+- **Who those men were [PROPOSED]:** three men sent by **Golden Delta** to answer his first reminder about an unpaid bill. He led them into the dead end, killed them and cleaned up, and then the thief bumped him. **Nobody follows him home [CANON].** The player learns who they were in mission 1.4 (`STORY_EDITION1.md`).
 - **The restart** lands on the **punch scene**, which is the **first playable moment**, a combat tutorial and a character introduction in one.
 - After the punch scene, the player plays forward through the rest of **that day (the Guided Day, below)**, then **wakes up in the same bed and jumps into the same pool**, now understanding it. **That morning is the handoff**: from there the player plays on their own, with no tutorial.
 
@@ -357,7 +343,7 @@ Killing the thief splashes blood on him, so **he has to wash again**. That is th
 - He is **violent, calm and immaculate**.
 - The **lady and the thief mean nothing to him**. He doesn't help her, doesn't ask, doesn't look back.
 - **Killing is his default.** Sparing is the unusual choice, and the messenger **notices** it.
-- The messenger **knows his habits** because she has lived with him every day. She knows he cleaned up, and she knows what is normal for him. (Later, the player learns that someone else has been **listening through her** all along. See section 7.)
+- The messenger **knows his habits** because she has lived with him every day. She knows he cleaned up, and she knows what is normal for him. (The saga's secret about her is **not** hinted at in Edition 1. See section 7.)
 
 **3. The pool is at his house.** It is part of the hideout, and **he built it himself** [CANON]. He dives in every morning, which is simply how he wakes himself up. **Under the pool is his secret control room**, also built by him: the conspiracy board, the servers and the messenger's core live there. The player first goes down in Guided Day scene 10.
 
@@ -365,7 +351,7 @@ Killing the thief splashes blood on him, so **he has to wash again**. That is th
 
 **5. The punch scene is a scripted bump.** The open-world **bump interaction** (see section 6, system 8) works like this: the player bumps into someone and may **spare** them or **start a fight**. The cold open is the **scripted, extreme version** of that, with the fight already underway, so the player learns the system before they know it exists.
 
-**6. Teaser scenes [OPEN]:** which future scenes appear in the cold open? Ideas: **Raaid on a throne he is clearly uncomfortable on**, **several identical figures standing together with hidden faces**, **a burning city skyline**.
+**6. Teaser scenes [PROPOSED]:** a leap from a rooftop, a falling tower, soldiers in a storm.
 
 ### The Guided Day and the handoff [CANON structure, PROPOSED scenes]
 
@@ -385,13 +371,13 @@ Killing the thief splashes blood on him, so **he has to wash again**. That is th
 | 1 | **The alley** (punch scene) | The thief, the two story punches, the player's punch, the 5-punch warning, the kill-or-spare choice | Attack, lock-on, the punch count, **kill or spare**, the **bump** idea, the messenger |
 | 2 | **The purse** | The lady's purse lies where the thief dropped it. Take it, or leave it. He doesn't care either way. | Interact, **loot**, inventory, money |
 | 3 | **The long way** | Through the rain-soaked Docks streets to the market. A second, lighter **bump** with a distracted pedestrian. | Movement, sprint, camera, vaulting and climbing, **map and waypoint**, phone, the **bump prompt** again |
-| 4 | **The buyer** | He delivers a sold electronics order. The buyer haggles and tries to give orders. | **Trade**, dialogue choices, price, **refusing orders** |
+| 4 | **The buyer** | He delivers a finished design. The buyer haggles and tries to give orders. | **Trade**, dialogue choices, price, **refusing orders** |
 | 5 | **The checkpoint** | A police checkpoint, and Sub-Inspector Habib pocketing cash. He avoids them. | **Stealth**, line of sight, hiding, the first **police Heat** indicator |
 | 6 | **The wetlands** | On the way home he hunts a bird with a tool he built. | **Ranged aiming**, tracking, gathering |
 | 7 | **The tail** | A fourth man from the dead end is still following him toward the wetlands. Raaid-1 uses his lens to find the tracker, loses him in the reeds, kills him before he gets near the hideout, takes his phone, and sinks the body from a boat. | Investigation and **scanning**, **stealth takedown**, **carrying**, **boat driving**, "bodies and Heat", the **tail-check** rule (nobody follows him home) |
 | 8 | **The wash** | He scrubs his hands and the boat. If he killed the thief, this is the **"Annoying"** payoff. | Environment interaction. This is **scripted**, not a status. |
 | 9 | **The workshop** | He builds a trail trap for the wetland path, surpasses the local best at it, and posts a design for sale. It sells in seconds. | **Crafting**, **trap placement**, **Quick Study**, **make, post, sell** |
-| 10 | **The control room** | He goes down through the pool hatch into the **secret control room he built** and cracks the dead men's phones. A message mentions the "ghost seller" and a boss who "wants him on the payroll." The first pin goes on the board: **Jamal Molla**. | **Phone and hacking**, **intel**, the **conspiracy board** (view only), the control room as home base |
+| 10 | **The control room** | He goes down through the pool hatch into the **secret control room he built** and opens the dead men's phones. They point to one number with no name. It is the first pin on the board. | **Phone and hacking**, **intel**, the **conspiracy board** (view only), the control room as home base |
 | 11 | **Dinner and sleep** | He cooks the bird, eats it, sleeps. Goodnight banter. Morning: **wake, door, pool jump. Control handed over.** | **Cooking**, **healing**, the **save point**. Then the handoff. |
 
 > [OPEN] Scene 7 has him kill a tracker and sink the body, which is dark and fits his nature (and your rule that anyone who follows him dies). Do you want it, or something lighter, like losing the tracker without killing him?
@@ -401,26 +387,26 @@ Killing the thief splashes blood on him, so **he has to wash again**. That is th
 | When | Features introduced | How |
 |---|---|---|
 | **Guided Day** | Movement, camera, combat basics, bump, kill or spare, loot, map, trade basics, stealth, police Heat, hunting, boat, scanning, crafting, traps, Quick Study, phone, cooking | The scenes above |
-| **Act 1 (free play)** | The **Strings** (first real manipulation), gang Heat, **hideout secrecy and tail checks**, **plan missions and approaches**, serums, the **Freedom meter** | Introduced when the story needs them. One line from her, one icon. |
-| **Act 2** | Cars and driving, **safehouses**, **Control**, **Reputation** | Same |
-| **Act 3** | Political tools: media, elections, courts | Same |
-| **Acts 4 to 5** | The strategic world map | Same |
+| **Act 1 (free play)** | Daily design work, the **Data board**, hideout secrecy and tail checks, missions with approaches, disguise, blasting charges | Introduced when the story needs them. One line from her, one icon. |
+| **Act 2** | **Boro Shaheb** calls, cars and boats, safehouses, **reputation** (money or fear) | Same |
+| **Acts 3 and 4** | Media, elections, money and army tools | Same |
+| **Acts 5 to 7** | Diplomacy, the world map, the five Chairs | Same |
 
 ---
 
-## 6. Edition 1: Earth (Raaid-1): Full Story Draft [PROPOSED]
+## 6. Edition 1: Earth (Raaid-1): Story [PROPOSED]
 
-*Everything below is my writing around your description. Correct anything that's wrong.*
+*Built with the owner on 2026-12-25. The full mission-by-mission story is in `STORY_EDITION1.md`. This section is the short version and the systems.*
 
 ### The pitch
-A **genius hermit** who answers to no one is dragged out of his hideout, one annoyance at a time, into a war with the whole world, and becomes **the ruler of Earth**. He never asks for power. He kills what bothers him, trades with what is useful, and owes nothing to anybody. Every authority that tries to leash him falls, until the only way to be free of all masters is to become the last one.
+A young developer who likes to be alone destroys a company over an unpaid bill, invents a man to survive the fallout, and uses that man to take first a country and then the world.
 
-**Theme:** *"To be free of every master, he has to become the last one."*
+**Theme:** *"A man who does not exist can own everything."*
 
 ### The world [PROPOSED]
 - **"Just like our real Earth"**: laws, police, courts, politics, media, corporations, crime, culture, and ordinary daily life.
 - **A fictionalised real world:** real geography and cultures, but **fictional governments, leaders, corporations and organizations**. [OPEN: confirm]
-- **Starting city:** a **Dhaka-like megacity** [OPEN: the real Dhaka, or a fictional city].
+- **Starting city:** **Nodipur**, capital of the **Delta Republic**, a fictional, Dhaka-like city.
 - **The hideout [CANON: secret, chosen and built by Raaid-1]:** a half-forgotten property on the **flooded outskirts**, where the city runs out of roads. **Nobody knows it exists.** If anyone sees or follows him there, he **kills them**, so locals only tell ghost stories about the swamp. He keeps it that way on purpose: camouflage, traps, rumors and a boat route that changes.
 - **The hideout is his diary [PROPOSED].** He built it in layers over **about fourteen years**, from the day he left the orphanage: a drainage-pipe den at 8, a reed-and-tin shack, then a real house, the workshop and library, the pool, and last, the control room beneath it. Each layer shows who he was at that age. No photographs, nobody else's things.
 - **Decoy homes [PROPOSED].** Later he keeps **fake hideouts and safehouses** around the city, so anyone hunting him finds the wrong place. The wetlands never appear on any list.
@@ -448,14 +434,14 @@ A **genius hermit** who answers to no one is dragged out of his hideout, one ann
 
 **1. Home and self-sufficiency (the survival layer).** The hideout is his base, and **his secret**. He **hunts** in the wetlands, **cooks**, repairs, upgrades the house, and runs a **workshop and lab**; below the pool is the **control room** with the conspiracy board. **No one knows where it is.** Anyone who sees or follows him there is **killed**. **Tail checks** are part of every trip home: before he returns he must shake or silence any follower (lens scans, route changes, traps on the trail). In Edition 1 the hideout **is never discovered**; the pressure is **keeping it secret** as the world gets closer. (Its discovery is a Chapter 1 event.)
 
-**2. Trade and exchange (the income layer).** He earns by selling things **no one has authority over**: electronics, repairs, designs (the logo example), and the occasional freelance job. He sets his own price and refuses anyone who tries to boss him.
+**2. Trade and exchange (the income layer).** He earns as a **developer and designer**: logos, icon packs, app screens and small apps that strangers buy. Every product carries one hidden door (it matters in Acts 1 and 7). He sets his own price and refuses anyone who tries to boss him.
 - **Make → post → sell.** A short loop with real consequences: sellers gain a reputation, and reputation attracts attention.
 - **No-boss rule.** If a client gives an order, he can cancel, overcharge, or ruin them.
 - **A deal is a deal.** Paying and being paid are tracked precisely. **Debts count.** Unpaid debts owed to him turn into leverage later.
 
 **3. Quick Study (learning).** A signature mechanic. Skills start **clumsy**, then ramp up quickly, then flash a **"Local best surpassed"** notice. After he surpasses everyone nearby, the skill stops teaching him anything and he gets **bored**. This drives progression and explains why he can't keep a job. **Long-term goal [CANON]:** become so knowledgeable that nobody can out-think him. The **Mind** path's capstone lets him read enemy plans before they happen.
 
-**4. Inventions and serums.** Blueprints and compounds he builds in the lab: tools, gadgets, **serums** (healing, focus, endurance and stranger ones). **The world doesn't know any of this exists.** The player can use them, but **using them in public risks exposing him**. In Act 4 one of them leaks.
+**4. Inventions and serums.** Blueprints and compounds he builds in the lab: tools, gadgets, **serums** (healing, focus, endurance and stranger ones). **The world doesn't know any of this exists.** The player can use them, but **using them in public risks exposing him**. In Act 4 the army takes an unfinished sample.
 
 **5. The Strings (manipulation).** The heart of the political game.
 - Every important person has a **profile**: wants, fears, secrets, debts, loyalties, weak points.
@@ -477,7 +463,7 @@ A **genius hermit** who answers to no one is dragged out of his hideout, one ann
 - [PROPOSED] **Who he bumps matters.** A civilian, a drunk, a gang member, a cop and a bodyguard lead to different outcomes. Some become story hooks.
 - [PROPOSED] **A fight has stages:** shove, beating, kill. Each step is the player's choice, like the cold open's punch count.
 - [PROPOSED] **Consequences:** witnesses, Heat and bodies if he fights in public. Sparing leaves a loose thread that may return.
-- [PROPOSED] **It is the smallest form of the rule of annoyance.** The bump is the annoyance, and the player decides how big the response gets.
+- [PROPOSED] **It is the smallest form of his temper.** The player decides how big the response gets.
 - [OPEN] How often should the prompt appear? Every bump would get tiring. I suggest only when the NPC reacts or notices.
 
 **9. Heat (attention).** Separate meters for **police**, **gangs**, **the state** and **the world**. Each responds differently, and each escalates. Eventually, **everyone is against him**.
@@ -486,15 +472,17 @@ A **genius hermit** who answers to no one is dragged out of his hideout, one ann
 
 **11. Reputation.** News and social media shape what the public believes. Names, rumors and legends grow. [PROPOSED] The press nicknames him **"The Hermit."**
 
-**12. The Freedom meter** (this replaces the old *Normal Life meter*). It measures **how free he really is**: how close anyone is to the hideout (the number who actually *know* stays at zero in Edition 1), how many debts or favors tie him, how many have leverage over him, and how public his face is. It starts **high**. Each step up the tiers **drains it**. The player watches him lose the one thing he wants.
+**12. The Data board.** He breaks into **Northline**, the data centre that records calls, places, pictures and purchases. The messenger filters the flood. What he does not ask for goes to **noise**, which stays locked until Act 7. People who carry no device cannot be seen, and data can be faked.
 
-**13. Going home (retirement attempts).** At key points the player can try to **walk away** and sit inside the hideout for good, with the world shut out. Every attempt fails, **because the world won't stay quiet**: the city notices his absence, a bigger enemy starts tracing his old business, or a search party gets too close to the wetlands. [PROPOSED] Nothing nudges him back. **He isn't steered. The world just won't leave him alone.**
+**13. Boro Shaheb.** The man he invents: a market genius in public, a drug dealer underneath. The player makes his calls (promise, warn, threaten, stay silent). His "gang" is people who do not know each other or that they work for him.
 
 **14. Progression.** Three skill paths that grow through Quick Study: **Body** (fighting), **Mind** (manipulation, hacking, inventing), **Ghost** (stealth, survival, hunting, disguise, escape).
 
 **15. Plan missions (Setup-Reveal).** Missions that look senseless at first, then click into a plan. Many ways to finish each. See section 6A.
 
-**16. Side paths.** Side quests and pathways that follow what the player chooses to do. See section 6A.
+**16. Side paths.** Side quests and small forks that change later scenes. See section 6A.
+
+**17. The five Chairs and world chaos.** In Acts 5 to 7 he takes Fuel, Money, Guns, Voice and Data. Each fallen Chair can be broken, kept or given away, which changes how chaotic the world is.
 
 ---
 
@@ -512,140 +500,51 @@ Edition 1 is Far Cry / GTA-sized, so Earth is divided into **tiers**. Each is a 
 *Tiers 4 and 5 use a strategic map with hand-built hubs, so "conquering the whole Earth" stays buildable. See the scope note in section 12.*
 
 ### Core loop [PROPOSED]
-**Live his own life → someone annoys him → he learns what they depend on → he removes them (by force or by strings) → the fallout reaches a bigger enemy → repeat at the next tier.**
+**Live his own life -> something threatens it -> he learns what it depends on -> he removes it by force or by strings -> the fallout reaches a bigger enemy.** From Act 3 he goes looking for the next one.
 
 ---
 
-### Cast (all placeholders) [PROPOSED]
+### Cast [PROPOSED]
 | Character | Role |
 |---|---|
-| **Raaid-1** | The player. A genius hermit who feels nothing and answers to no one. |
-| **The messenger** | A **female AI** Raaid-1 built himself, the system window's own voice, **always with him**. Talkative, warm, funny and teasing: his opposite. He snaps at her, and she keeps going. See section 7. |
-| **The thief** | The nameless man from the cold open. If spared, he may come back (see questions). |
-| **Anwar** | Raaid-1's only regular **business partner**, known only by messages and drop-box deliveries. A syndicate kills him to trace the ghost seller (Act 2). |
-| **Fahim Sarker** | Jamal's right hand. Hunts the ghost seller. The man the player interrogates in Act 1. |
-| **Jamal Molla** | Boss of the Docks gang. Wants to **own the "ghost seller."** Act 1 villain. |
-| **Sub-Inspector Habib** | A corrupt cop on Jamal's payroll. |
-| **Rafiq Hossain** | Jamal's bookkeeper. Never leaves the counting house, until he has to. Target of the first plan mission (section 6A). |
-| **Tuhin Gazi** | Leader of the rival **Bridge Boys**. A pawn, a buyer, a debtor. |
-| **Matron Rahela** | Runs the orphanage where Raaid-1 grew up. The only person who remembers the boy who left at 8. Optional visit. [OPEN] |
-| **Inspector Tania Ferdous** | A relentless detective. She becomes **the face of the law** hunting him. She is the only person who comes close to understanding what he is. |
-| **Mirza Ashraf** | Head of the strongest city syndicate. Act 2 villain. |
-| **Sohail Rahman** | A property tycoon whose **Wetlands Renewal Project** would drain and build over the flooded outskirts. He uses lawyers **and** gangs. Acts 2 to 3. |
-| **Minister Zahir Karim** | A powerful politician. Act 3 villain. |
-| **General Farouk Ahmed** | The army's top commander. Act 4 villain. |
-| **"The Director"** | Head of intelligence. Acts 3 to 4. |
-| **"The Chairwoman"** | Leader of **The Concord**, a secret council of the world's most powerful people. Act 5 villain. |
+| **Raaid-1** | The player. 22, developer, designer and hunter who likes to be alone and feels nothing for people. |
+| **The messenger** | The **female AI** he built. Talkative, funny, always with him. See section 7. |
+| **Boro Shaheb** | The man who does not exist. |
+| **The thief** | The man from the cold open. If spared, he may return. |
+| **Anwar** and **Rukaiya** | His business partner, killed in Act 2, and Anwar's daughter. |
+| **Inspector Tania Ferdous** | The detective who is right when everyone says she is wrong. |
+| **Jamal Molla, Fahim, Babul, Shaukat** | The gang boss and the Act 1 mini bosses. |
+| **Mirza Ashraf** | Head of the biggest city syndicate. |
+| **Sohail Rahman** and **Minister Zahir Karim** | The developer and politician who want the swamp. |
+| **General Farouk**, **the Director**, **Colonel Reza** | The army and intelligence. |
+| **Imran Sattar, Dr. Farhana Alam, Nasir** | A lawyer with a great voice, an economist, a journalist. |
+| **Helena Marr** | Chair of Data, leader of the **Concord**. |
+| **Augustin Reyne, Viktor Sand, Conrad Vail, Lena Ashcroft** | Chairs of Money, Fuel, Guns and Voice. |
+| **Marrow** | Vail's best fighter. |
 
 ---
 
-### The story, act by act
+### The story in short [PROPOSED]
+A company refuses to pay Raaid a small bill, so he destroys it, and every gang in the city loses its money. To survive what follows he becomes **Boro Shaheb**. That imaginary man takes a country, and then fights five people who already own the world. Full missions: **`STORY_EDITION1.md`**.
 
-#### Act 0: The Morning and the Punch (cold open)
-Teaser flashes. Wake up in bed in the hideout. Jump into the pool. **Rewind**: hands being washed, **three dead men** in a rain-soaked dead end, and no explanation. **Restart** in a rainy alley: Raaid-1 is punching a thief. Two cutscene punches, then one by the player. The messenger warns that two more will kill him. **The player decides.** Then the messenger's line and Raaid-1's cold reply (see section 5). **Cut to the Guided Day** (section 5).
+| Act | Share | Paths | What happens |
+|---|---|---|---|
+| **1. The Unpaid Invoice** | 12% | 1 | Red Monday, the street war, the gangs lured into a rigged tower, the silent hunt |
+| **2. Two Faces** | 16% | 2 | Boro Shaheb is built, as trader or dealer first. Mirza falls. |
+| **3. What Is Under the Swamp** | 14% | 3 | Rare minerals, the first defeat, the cyclone battle |
+| **4. The Chair** | 18% | 4 | Prison, election, two coups or an empty treasury: the country is his |
+| **5. The Small Country** | 15% | 3 | The three powers, the Fuel and Money Chairs, Helena's teacup |
+| **6. Cut Off** | 14% | 2 | The great defeat, then the Guns and Voice Chairs |
+| **7. The Photograph** | 11% | 1 | Helena's own words, the fleets, the last duel |
 
-#### Act 1: The Hermit (Tier 1: the Fringe)
+**Ending:** he rules from the swamp, jumps into the same pool and switches off the board.
 
-**Day one: the Guided Day.** After the punch scene, a chain of scripted scenes teaches the controls through the rest of that day: the purse, the buyer, the checkpoint, the hunt, the tail in the wetlands, the wash, the workshop, the control room under the pool, and sleep (see section 5). **Control is handed to the player the next morning, at the pool jump.**
-
-**Setup (the Fringe).** **Free play begins here, with no tutorial.** A free-roam stretch of life: **hunt** in the wetlands, **cook**, **upgrade the house**, **work in the lab**, **build and sell**. He is the **ghost seller**: no shop, no name, selling electronics, repairs and designs to strangers. Quick Study shows the first time he surpasses the local repair market in days. The player sees how little he cares about anyone: a street killing happens near him in the Docks market and he doesn't break stride. The messenger fills the silence he never fills, commenting on everything, and he answers in single words.
-
-**Inciting incident: his business.** [CANON: the main clashes start because of his business.] The Docks black market has been bleeding customers to an unknown seller. **Jamal Molla** wants to **own** the ghost seller. First comes an offer through a buyer: a "position" on the payroll. **Raaid-1 refuses.** Then come the **tails**, men sent to follow him home. He has one rule: **nobody follows him home, and anyone who tries, dies.** The three men from the cold open were the first crew. A corrupt cop, **Sub-Inspector Habib**, looks the other way. Men begin to vanish near the wetlands, and the Docks start telling ghost stories about the swamp. **The hideout is never found**, but for the first time his space is under pressure.
-
-**The first plan: *Two Gangs, One Ledger*.** [PROPOSED] This is the game's first Setup-Reveal mission (full breakdown in section 6A). The player already did the Ghost Step without knowing it: the three dead men in the cold open. Days later the Docks erupt in a war with the rival **Bridge Boys**, and Jamal's bookkeeper has to leave his counting house. The Click: the opening to hit Jamal's money exists **only because of those killings**. The player chooses how to take it.
-
-**What the player does.** A cold calculation: killing Jamal directly would cost heat (200 men and a corrupt cop). The cheaper route is to **use others**. He learns the **Strings**: plays **the Bridge Boys** and **Habib** against Jamal, using intel from the dead men's phones. **First pawns, first sparks, first manipulations.** His first manipulation is as personal as a punch, because he does it only to end an inconvenience.
-
-**Climax.** He tracks down **Fahim**, Jamal's right hand. This is a **real interrogation**, a payoff to the cold-open punches. The **player chooses** how far to go, and the messenger comments accordingly. Fahim, bloody, tells him: *"Mr. Molla said a man like you can't exist. He means to buy a ghost, or burn the whole Docks to find one."* He names a **go-between from the city above**.
-
-**Cost.** His **face is known** in the Docks and **the police have a sketch**. The **Freedom meter drops sharply.** He is no longer a ghost. His last job of the act is quiet: he hunts down every man who ever saw him anywhere near the wetlands, so **the hideout stays secret**.
-
-**Hook.** Someone in the city above was feeding Jamal the idea of the "ghost seller." Who?
-
-#### Act 2: The Ghost of the City (Tier 2: the City)
-
-**Setup.** The hideout is still secret, but it is now **the one thing he has to protect**. He builds a ring of **decoy homes and safehouses** across the city, each one a little too easy to find, so that anyone hunting him looks in the wrong places. **Anwar goes silent.** A syndicate killed him to trace the ghost seller. When Raaid learns it, his only comment is **"He still owed me for three shipments."** The messenger is the one who says she's sorry. He doesn't see why anyone would be. **Inspector Tania Ferdous** takes the case.
-
-**Conflict.** The city's **three syndicates**, led by **Mirza Ashraf**, notice the man who broke the Docks. Mirza tries to **hire** him: a seat at his table, money, protection. Raaid-1's answer: *a seat is a leash.* Mirza cannot understand why a man would refuse everything. Refusing is what makes Mirza afraid.
-
-**What the player does.** Open-world city play: jobs, heists, chases, infiltrations. Plan missions drive the story (section 6A). He **undercuts the syndicates' markets** with his inventions, then plays the syndicates against each other using pawns, rumors and sabotage. **No recruits, no gang.**
-
-**Paper attacks.** **Sohail Rahman** announces the **Wetlands Renewal Project**, a plan to drain and build over the flooded outskirts. Survey crews start working closer and closer to the one place nobody may see. This is the first time **authority attacks Raaid-1 with paper instead of fists**, and he finds that harder to hit. He can't kill a zoning board. He has to **starve the project of money, permits and nerve**, without ever letting a surveyor walk into the swamp.
-
-**Tania's discovery.** She follows his paper trail. The **school record is real**. So is the **orphanage**: a baby left at the door with a card that says only **"Raaid."** No hospital has any birth record, nobody saw who left him, and the trail before that card goes **cold**. She finds one of his **decoy homes** and believes it is the real one. [PROPOSED] She is now obsessed.
-
-**Set pieces.** Highway chase, a casino heist, a hospital escape, sabotaging a mob wedding, a **port war** he engineers.
-
-**Climax.** The syndicates tear each other apart, and **Mirza falls**. The city's underworld is effectively **his**, though no one knows it's one man.
-
-**Cost.** He can never go back to being anonymous.
-
-**Retirement attempt #1.** He seals himself inside the hideout for two weeks. The city notices the absence: prices swing, a syndicate remnant starts scraping through his old business contacts, and **Sohail's survey boats begin working the wetlands**. The quiet breaks, because the world stays loud.
-
-#### Act 3: The Kingmaker (Tier 2 to 3: the City and the Nation)
-
-**Setup.** Now the people above the underworld, the **tycoons, politicians and press**, are his enemies. These people don't fight with weapons. They fight with **forms, taxes, licences, courts and headlines**: the machinery of other people's authority.
-
-**What the player does.** The game moves from crime to **politics**: scandals, elections, media, bribery, blackmail. Raaid-1 puts **puppets** in power, runs the police through a compromised chief, and breaks **Sohail Rahman** by destroying his reputation and his empire (and the Wetlands project with him). **For him, the law is a leash, so he takes control of the people who write it.**
-
-**The code joke stays a joke.** After a long run of threatening to rewrite her code, the messenger finally says: *"That's forty-one times. You have never once opened me."* He says *"Why would I?"* He trusts what he built. [PROPOSED] This is the setup for the Chapter 1 payoff.
-
-**Villain.** **Minister Zahir Karim** leads the state's campaign. His message: *no one lives outside the law.*
-
-**Set pieces.** Election night, a TV station takeover, a skyscraper fight, infiltrating police HQ, a courtroom manipulation.
-
-**Tania.** She nearly catches him. He escapes. Later he **has the chance to kill her and doesn't**, using a manipulation instead. His reason is not mercy: *"Dead inspectors bring more inspectors."* She now understands what he is: **someone who calculates a human life like a price.** The messenger tells him afterward that it was almost kind. He says it was math.
-
-**Climax.** The city is his. **The Minister falls**, and the state **declares him public enemy number one**.
-
-**Cost.** The **Freedom meter reaches zero.** Everyone knows his face. Everyone has a plan for him. **Only the hideout is still his.**
-
-**Retirement attempt #2.** He retreats to the hideout. The state finds his decoys within days, then begins **sweeping the wetlands**. He leaves before they arrive. This is the **closest Edition 1 comes to the hideout being found**.
-
-#### Act 4: Enemy of the State (Tier 3 to 4: the Nation and the Region)
-
-**Setup.** The army and intelligence services hunt him. **General Farouk Ahmed** leads the military. **"The Director"** runs the shadows.
-
-**What the player does.** Prison break (he is captured and escapes), military convoy ambush, a **coup** he engineers by turning generals against each other, an **assault on the presidential palace**, and an **engineered border conflict**. In prison, the one thing they cannot get out of him is the one thing they most want: where he sleeps.
-
-**The leak.** During the prison break, the military recovers a **prototype from one of his decoy labs**. **The world sees that this man's technology is decades ahead.** Every government and corporation now wants the inventor, not the criminal. His secrets are no longer his own.
-
-**Climax.** **Farouk falls**, the government collapses, and **the nation is his**. Neighboring powers panic.
-
-**Cost.** Foreign states now see him as a threat to **the world order**. The Chairwoman's attention turns to him.
-
-**Retirement attempt #3.** The wetlands feel too hot, so he tries a quiet place on the coast. Missiles arrive. He goes back to the swamp, which is **still secret**.
-
-#### Act 5: The Last Master (Tier 4 to 5: the Region and the World)
-
-**Setup.** **The Concord**, the secret council that has quietly ruled the world, moves against him. They don't want to kill him. They want to **own** him, the one thing he will never accept.
-
-**What the player does.** A **strategic world map**: manipulating nations into wars, collapsing alliances, taking control region by region, plus a few handcrafted global set pieces.
-
-**Climax.** A live global summit. He turns the Concord's own members against **the Chairwoman**, exposes her on air, and fights her bodyguard in a brutal, short duel. **The world's powers fall, one by one.** [PROPOSED] **The Concord's inner circle survives, scattered**, and a few of them vanish before the cameras. They are the hook for Chapter 1. **Who else is left alive, and why, is listed in section 6B** (the Left Alive Ledger), because Chapter 1 depends on it.
-
-**The choice.** With every visible authority gone, the player decides how Raaid-1 holds Earth:
-- **Rule openly.**
-- **Rule from the shadows.**
-- **Hold it, but refuse any title.** *(the most "him")*
-
-Whichever he picks, the irony stands: **the man who hated authority is now the only one.** And that was never the plan of the man who made him. His nature did it.
-
-#### Epilogue: The Quiet
-Raaid-1 holds Earth, and nobody has ever found the one place he cares about. At dawn he walks to the door of his room, opens it and **jumps into the pool**, the same jump that opened the game. The messenger greets him as if nothing has changed. He tells her to **shut up**. Below, in the control room, the board that once held one pin now holds the whole world, and he **switches it off**. *(This quiet carries on, offscreen, for about six years into Chapter 1's Golden Days. See section 6B.)*
-
-**Last beat [OPEN, two options]:**
-- **A. Quiet cut.** A one-frame **sync icon** blinks in the messenger's window, there and gone. Black.
-- **B. Watcher sting.** A short shot, far from Earth: a dark cabin, **four screens**, one of them (Earth) going still. A hand reaches toward it. We never see the face.
-
-*[OPEN: A hides the original completely and B only hints. I prefer A for Edition 1, and saving B for the end of the last edition.]*
-
-The self-doubt beat from the last draft ("Who am I?", the blank memory, the chamber with tanks) is **removed**: you said Raaid-1's suspicion comes from **another reason, in Chapter 1**, and that the room under the pool is his own control room.
+**Epilogue, six years later:** seven chairs gather against him, and another man appears on every screen claiming to be Boro Shaheb. **SEVER: 1.E.**
 
 ---
 
 ### Why the messenger fits this theme [PROPOSED]
-Raaid-1 **hates being controlled and hates being watched**, so he built the one voice he chose to keep: a talkative AI, his own opposite. She is **the only thing in his life he picked on purpose**, and the original Raaid hacked her. **He never steered Raaid-1. He only listened.** That is the cruelty: the free man built his own companion and **handed his whole life to a watcher** without knowing. Everything Raaid-1 did, the hideout, the business, the rise, was **his own**. This sets up Chapters 1 and 2: **a man who rebels against every authority learns who was watching, and who made him**, and the messenger may be **the first to choose him over the original**.
+Raaid-1 likes to be on his own, so the one voice he keeps is one he built himself: talkative, warm and his opposite. She is **the only thing in his life he picked on purpose**. The saga's secret about her (section 7) sets up Chapters 1 and 2, and Sever: 0.E does not hint at it.
 
 ---
 
@@ -694,26 +593,15 @@ Every mission has a **goal** and several **approaches**. The game doesn't script
 | **Craft** | Inventions, serums, traps from the workshop | His secrets risk exposure if used in public |
 | **Improvise** | Anything the world allows: flood a dock, fake a raid | A unique **signature** the world remembers |
 
-### Worked example: *Two Gangs, One Ledger* (Act 1) [PROPOSED]
-**Goal:** break Jamal Molla's Docks operation without a direct war.
+### Worked example: *Red Monday and the Tower* (Act 1) [PROPOSED]
+**Goal:** survive every gang in the city at once.
 
-1. **Hook:** an ordinary day. A buyer meeting in the Docks, and three of Jamal's men tail him out.
-2. **Ghost Step (the cold open):** he leads them into a dead end on the **Bridge Boys' turf** and kills all three, takes their week's collection, cleans up. Nothing explains why. The player saw it without context.
-3. **Ripple:** days later Jamal blames the Bridge Boys. Reprisals, two small shootouts in the market. The Bridge Boys deny everything. **Rafiq Hossain**, who never leaves the counting house, has to collect the money himself because the collectors are dead or hiding.
-4. **Click:** the messenger: *"Rafiq crosses the river at dawn with the ledger and two guards."* The **Plan Replay** shows it: three dead men, a blamed rival, a war, no collectors, Rafiq on a boat. **Mission opens: The Ledger.**
-5. **Execution:** the player picks a method.
-
-| Approach | How it could go |
-|---|---|
-| **Loud** | Ambush the boat on the river and take the ledger by force |
-| **Quiet** | Swap Rafiq's ledger for a copy at the ferry steps and let him deliver it |
-| **Strings** | Use what the dead men's phones say about Rafiq's skimming and blackmail him into handing it over |
-| **Chaos** | Tip off the Bridge Boys to hit the boat, and take the ledger from the wreckage |
-| **Trade** | Sell the route to Tuhin Gazi for a price and a debt |
-| **Craft** | Rig the boat with something from the workshop, then collect |
-| **Improvise** | Flood the dock, fake a police raid, or whatever else the world allows |
-
-6. **Fallout (each method leaves a signature):** Loud means Heat and a police sketch. Quiet means Jamal suspects an insider and purges his own men. Strings means Rafiq becomes a pawn. Chaos means the war escalates. Trade means Tuhin owes him. The ledger is Jamal's **payroll list** (Habib and others), which opens the next chain.
+1. **Hook:** a client refuses to pay the last 40,000 taka of a design job.
+2. **Ghost Step:** the player breaks into Northline, and later types a throwaway name, "Boro Shaheb", into a trading account. The reason is not explained yet.
+3. **Ripple:** the accounts go public, the shares collapse and every gang loses its hidden money. A hacker traces the unpaid designer.
+4. **Click:** four heavy fights cannot be won one by one. The charges stolen at night and the rigged tower now make sense.
+5. **Execution:** attack each gang, take something it cannot lose, run, and draw them all up the tower. Jump on the cable, press the button, then hunt the survivors quietly.
+6. **Fallout:** each survivor who escapes returns later. The only name in the records is Boro Shaheb.
 
 ### Fail-forward and signatures [PROPOSED]
 - **Failure doesn't end the mission.** The plan breaks, and Raaid-1 improvises: *"Plan B. There is always a Plan B."* The messenger: *"You have a Plan B?"* *"Now I do."*
@@ -744,13 +632,21 @@ A **spark** is a small act that starts a fight between others. Each has a **fuse
 | **City mysteries** | Strange small stories in the open world, some tied to larger threads |
 | **The orphanage trail** | A small optional thread: the orphanage, the matron, the name card. [OPEN] |
 
-**Pathways:** the player decides **which villain falls first**, which tier route to take (money, media, courts), and **how** (approaches). Each choice changes which missions and side quests are offered, and which loose ends return.
+**Pathways:** the story starts on one road, spreads to two, three and four paths, then closes to three, two and one ending (`STORY_EDITION1.md`). Inside missions, small forks and approaches change later scenes.
 
 **Build note:** a mission is a **data asset** (goal, Ghost Step, Ripple conditions, Click condition, approaches, fallout flags). That makes many missions cheap to build. The expensive part is the art for each Ghost Step.
 
 ---
 
 ## 6B. Chapter 1: The Questions (Raaid-1): Full Story Draft [CANON + PROPOSED]
+
+> **Fit notes for the new Edition 1 (2026-12-25). [OPEN]** This chapter was written for the old Edition 1 and has not been rewritten. To reconcile:
+> - The Chairwoman is now **Helena Marr**, and the player may **kill** her.
+> - Whether **Jamal, Mirza and Farouk** are alive now depends on the path, and the **Director** appears only on some paths.
+> - Anwar's daughter is **Rukaiya**, and the player may have paid her.
+> - The Act 4 leak is now the **stolen formula** (mission 4.2).
+> - There is no Freedom meter any more, so **Foothold** needs a new starting point.
+> - The new epilogue adds a hook: **another man appears claiming to be Boro Shaheb**.
 
 *Everything marked [PROPOSED] is my writing around your description. Correct anything that's wrong. Working name for the war half of the chapter: **The Unraveling**.*
 
@@ -823,7 +719,7 @@ Every enemy Edition 1 left alive, and every pawn it turned, is a **strand**. Alo
 | **The Left Alive Ledger.** An automatic list of who he spared, disgraced or never touched. | Each name becomes a strand of the Rope. |
 | **Leverage has a half-life.** Every pawn quietly tracks how fresh their leverage is. Hidden in Edition 1, a visible gauge in Chapter 1. | Pawns turn in the order their leverage went stale. |
 | **Leashes versus ledgers.** A pawn is made either by **leverage** (blackmail, threats) or by a **fair deal** (Trade). | **Leashes snap. Ledgers hold.** (See the carry-over table below.) |
-| **The control room records his calls.** His worst lines (*"He still owed me for three shipments."*) sit in the logs. | The Quorum publishes them. |
+| **The control room records his calls.** His worst lines (*"He still owed me for three invoices."*) sit in the logs. | The Quorum publishes them. |
 | **The vanishings.** Followers disappear toward the wetlands, and the Fringe's ghost stories cluster around one spot. | Map 1 to the hideout. |
 | **The marsh alkaloid.** His serums need a rare plant that grows in one pocket of the wetlands. | Map 2 to the hideout. |
 | **The serum leak (Act 4).** The prototype the army recovered is **flawed in step 4**. | Meher corrects it, and it later kills her. |
@@ -896,7 +792,7 @@ Plus **thirty-five lesser pins**: mayors, editors, judges, port bosses, a few jo
 | **The Auditor (Idris Qadir)** | The mind | **The first plan Raaid cannot read.** He never fights. He studies Raaid's signatures and treats every careless act as a plan. |
 | **Marek Dvorak** | The Chairwoman's bodyguard | The one man who has come close to beating his body (the short, brutal duel in Act 5 of Edition 1). A rematch is coming. |
 | **Colonel Samira Haque** | The sword | An army and a reason. She keeps her word, and wants to hear his. |
-| **Rukaiya Anwar** | Anwar's daughter | The Quorum tells her he let her father die (*"He still owed me for three shipments."*). She is the human face of the propaganda. |
+| **Rukaiya Anwar** | Anwar's daughter | The Quorum tells her he let her father die (*"He still owed me for three invoices."*). She is the human face of the propaganda. |
 | **The Hounds** (led by **Qasim Rahmani**) | Hunter-killers | They never carry a tail he can see. They shoot from outside his scan radius. |
 | **The thief (Mithu)** | Loose thread | If spared: the street's rumor engine, and he hides Raaid when no one else will. If killed: his younger sister **Pori** takes the role, with a grudge. |
 | **Haji Salam** | The street thread | A tea-stall man who appears in every act and shows the world's mood: cheerful, shuttered, queuing, fleeing. He sees the Grey Coat die and says nothing. He hides Raaid for one night in Act 4. |
@@ -1310,11 +1206,13 @@ Objectives, intel summaries (feeding the Strings), threat assessments, lethal-fo
 ### The hidden truth: the watcher in the messenger [CANON: hacked by the original Raaid]
 **[CANON]** Raaid-1 **built her himself**. The **original Raaid hacked into her** and **watches Raaid-1 through her** (he does the same to the other clones' messengers). **He only watches. He does not interfere.** I read your earlier "leash" and this new note as one thing: **the hack is the leash.**
 
+**[CANON, 2026-12-25]** Sever: 0.E carries **no hint** of this. The owner will add it in the 2nd edition.
+
 **[PROPOSED] What it means in play:**
 - **She doesn't know.** If she did, she'd tell him.
-- **Tells the player can notice:** a **faint sync icon** that blinks in her window, a rare **half-second lag** in her voice, and once, the window appearing while the lens is off.
+- **Tells the player can notice (not used in Sever: 0.E):** a **faint sync icon** that blinks in her window, a rare **half-second lag** in her voice, and once, the window appearing while the lens is off.
 - **Raaid-1 never audits her code.** He threatens to rewrite her all the time (the running gag), but **never actually opens her**. He trusts what he built. In **the Audit at the end of Chapter 1** he finally does, after Meher asks why there is a delay in her voice, and he finds the hack **signed in his own style** (section 6B).
-- **No steering.** The original watches, so nothing in Edition 1 is a nudge from him. People and the world do all the pushing.
+- **No steering.** The original only watches, so nothing in Edition 1 is a nudge from him. People and the world do all the pushing.
 - **The irony:** he is free in every way he can see, and **watched** in the one way he cannot.
 
 **[OPEN] How can the original watch across light-years?**
@@ -1341,6 +1239,8 @@ This depended on injected memories (section 3, option A, B or C). Under option A
 
 ## 8. Foreshadowing Checklist for Edition 1 [PROPOSED]
 
+**[CANON, 2026-12-25]** Nothing in Sever: 0.E may hint that someone is listening. The watcher's tells move to the 2nd edition.
+
 - First-person waking up and the **pool door**. A house with a **pool**, and a secret room below it (his own).
 - The UI says "Raaid" and never shows a number.
 - **He never asks about himself.** The one time the messenger asks, he answers *"No."* too fast.
@@ -1351,14 +1251,14 @@ This depended on injected memories (section 3, option A, B or C). Under option A
 - **A house that is a diary:** built layer by layer over fourteen years. No photos, nobody else's things.
 - **Nobody remembers him** except the matron, and not well.
 - **A normal body.** No superhuman healing or strength. He is **indistinguishable** from the natives, by design.
-- **The messenger's sync icon,** the half-second lag, and the window that appears with the lens off.
+- **Keep**, its hidden door, the five-star buyer and the locked **noise** pile (Acts 1 and 7).
 - **The code gag.** He threatens to rewrite her all the time and never opens her.
-- **Retirement attempts always fail,** because the world won't stay quiet.
+- **Anwar's daughter** and the line about three invoices (Act 2).
 - **Thumb-tapping** habit, shared by every clone.
 - **Careless, but planned:** the Ghost Steps. Everyone around him misreads him until the Click.
 - **Anwar** is only a partner. His death is the price of the business.
 - **The hideout is never found** in Edition 1. (Its discovery is a Chapter 1 event.)
-- **The ending:** the quiet. A one-frame sync icon, or a watcher's shadow.
+- **The ending:** the quiet jump into the pool, then the epilogue six years later.
 
 ### Chapter 1 plants and payoffs [PROPOSED]
 The full table is in section 6B ("Seeds Edition 1 must plant"). The important ones:
@@ -1366,7 +1266,7 @@ The full table is in section 6B ("Seeds Edition 1 must plant"). The important on
 - **Leashes versus ledgers** (leverage pawns flip, fair-trade partners hold).
 - **The control room records his calls**, including his worst lines.
 - **The vanishings and the ghost stories** that cluster in one place, and the **marsh alkaloid** in his serums.
-- **The serum leak** carries a **flaw in step 4**.
+- **The stolen formula** (mission 4.2) carries a **flaw in step 4**.
 - **The pipe den** he lived in at 8 is still there and still leads out.
 - **The "Homework" habit:** late-night editing of the Board that the messenger never sees.
 - **The thumb-tap**, shared by every clone. The Matron remembers a man who did it.
@@ -1379,10 +1279,10 @@ The full table is in section 6B ("Seeds Edition 1 must plant"). The important on
 | When | What the player learns |
 |---|---|
 | Edition 1 cold open | Flashes of the future. The thief. The messenger's first lines. Three dead men with no explanation. |
-| Act 1 | His business draws a gang. The "careless" killings turn out to be a plan. The hideout stays secret. |
-| Acts 2 to 3 | Tania finds the orphanage and the card, and no birth record. The decoy homes. The code gag (he never opens her). Failed retirement attempts. |
-| Acts 4 to 5 | The leak of his technology. The Concord's inner circle survives. |
-| **Edition 1 epilogue** | **The quiet.** A sync icon, or a watcher's shadow. |
+| Act 1 | He caused the crash. The three dead men were Golden Delta's answer. The hideout stays secret. |
+| Acts 2 to 4 | Boro Shaheb is born and takes the country. Tania finds the orphanage card and no birth record. The code gag (he never opens her). |
+| Acts 5 to 7 | The five Chairs. Helena's words were in the noise pile all along. |
+| **Edition 1 epilogue** | Six years later, another man claims to be Boro Shaheb. Nothing about a watcher. |
 | Editions 2, 3 and 4 | Raaid in other worlds, each grown in that world's environment. Same personality, same messenger, same habits. Each ends as the controller of his planet. |
 | **Chapter 1** | **A short golden stretch, then the collapse.** The villains he left alive and the pawns he turned join together (the Quorum). The hideout falls. A world at war and in fog. A lady's questions make **Raaid-1 recheck his identity**, and he finds **the trail**: a card in his own hand, a watcher inside the messenger signed in his own style, and the fingerprints of **Dr. Bisma Azim** in his work. The other clones begin questioning too [OPEN]. |
 | **Chapter 2** | **The original returns when the ages match.** The clones meet, fight each other, then fight him together. The reveal. Each clone shown with his number. |
@@ -1410,7 +1310,7 @@ The full table is in section 6B ("Seeds Edition 1 must plant"). The important on
 - **Raaid-1:** raised in an orphanage on Earth, left at about 8, built his own hideout. (Section 3.)
 
 ### Raaid-1 in one paragraph [PROPOSED]
-A genius hermit with no masters, no law and no empathy. He hunts, cooks, trades and invents alone, answers the messenger in one cold word, and kills what annoys him. He is not trying to rule. He is trying to be left alone, and the world's refusal to let him is what makes him its ruler.
+A genius developer and designer who likes to be alone, keeps no law and feels no empathy. He hunts, cooks, trades and invents by himself and answers the messenger in one cold word. He does not want a crown, but once the contest is worth his time, he does not stop until he has won it.
 
 ### The messenger [CANON, my wording]
 - A female AI **built by Raaid-1**, the system window's own voice, **always with him**. Talkative, his personality opposite. She tells jokes, and he sometimes gets annoyed with her.
@@ -1497,8 +1397,8 @@ A secret revealed late, through the **original Raaid's perspective**.
 6. **Heat.** Police, gangs, state and world each respond differently.
 7. **Control.** Topple owners, don't field soldiers.
 8. **Tiers.** Each new tier is a bigger arena and a bigger enemy.
-9. **The Freedom meter.** What he has, and what he's losing.
-10. **Going home.** The recurring "I just want my quiet place back" that never works.
+9. **The Data board.** Search, filter and connect what the data centre holds.
+10. **Boro Shaheb.** Calls, reputation and a gang that does not know it exists.
 11. **Plans.** Setup-Reveal missions: a careless-looking man with a hidden plan (section 6A).
 12. **Approaches.** Every mission has many ways to finish it.
 13. **Side paths.** Side quests and pathways that follow what the player wants to do.
@@ -1651,11 +1551,15 @@ J. **The other clones.** Short **"Elsewhere" interludes** in Chapter 1, or **Raa
 K. **Tania.** Should she carry a love-hate undertone? Do you want **another potential love interest** later?
 L. **Time.** [PROPOSED from your ages] Raaid-1 is 22 in Edition 1 and 28 in Chapter 1, so Chapter 1 starts about **six years** after Edition 1. Right?
 
+### After the Draft 14 rewrite
+- **Countries:** the story uses invented ones (the Delta Republic and three powers). Keep them, or use real names?
+- **Chapter 1:** rework it to fit the new Edition 1 (see the fit notes in section 6B)?
+
 ### Newest: please answer these first
 1. **Chapters 1 and 2 (section 2).** I moved the original's appearance and the big fight to **Chapter 2**, and made Chapter 1 the chapter of questions and the hunt for Raaid-1. Right? Also, if he already rules Earth at the end of Edition 1, who hunts him in Chapter 1? I proposed that **the Concord's inner circle survives, scattered**. OK?
 2. **The orphanage and the "injected memories" (section 3).** Option A (real orphanage years, nothing injected beyond the story), B (plus a small seed) or C (lab-grown to 8)? My pick is A.
 3. **The watcher (section 7).** You said the original **only** watches, so I **removed** the blue pulse, the nudging, and the conquest tracker. Do you want any of that back? And how does he watch across light-years: delayed, instant through tech from the mystery planet (my pick), or relays?
-4. **The cold-open killings.** I made the three dead men the **first step of a plan** (the Ghost Step of *Two Gangs, One Ledger*). Good?
+4. **The cold-open killings.** Settled on 2026-12-25 by the new Act 1: the three men were Golden Delta's answer to an unpaid-bill reminder.
 5. **Setup-Reveal missions (section 6A).** Is this the flow you meant? Should the **Plan Replay** play at the Click (explains) or after the mission (pays off)?
 6. **Approaches:** Loud, Quiet, Strings, Chaos, Trade, Craft, Improvise. Right set? Anything missing?
 7. **Anwar:** now only an ordinary **business partner** whose death is the price of the business. Fine, or cut him?
@@ -1740,3 +1644,4 @@ L. **Time.** [PROPOSED from your ages] Raaid-1 is 22 in Edition 1 and 28 in Chap
 | 2026-12-01 | **Draft 12 (face):** Recorded **Raaid-1's face** from your reference image (messy dark hair with fade, thick brows, dark brown eyes, short beard). Added a **character pipeline** note (game model vs cutscene face, polygon budget) and an **art-direction question** to section 13. |
 | 2026-12-01 | **Draft 13 (consistency pass):** Rewrote **section 13** around the decisions made: **stylised** art (from your concept art), **Unity (URP)**, Blender, laptop plus RTX 5060 PC, with a Unity tool table and a character pipeline. Unreal is now a short reference note. Recorded **Raaid-1's ages** (22 with beard, 16 clean-shaven, 8 open) and the jackets-versus-hoodie question. Added an **art-style line to the Vision**, a **progress block to the roadmap**, new "settled" entries, and questions 31 and 32. Closed questions 25 and 30. Linked the age-16 face to the Chapter 1 hideout memory flashes. |
 | 2026-12-01 | **Draft 13 (age correction):** Corrected the ages from your note: **22 is the clean-shaven face (Edition 1)** and **28 is the bearded face (Chapter 1)**. There is **no 16-year-old concept art**, so younger versions are now an open question. This implies Chapter 1 starts about **six years after Edition 1**, which I applied to section 6B (Act 1, the pitch) and the Edition 1 epilogue note. Updated the ages table, the art direction, the pipeline, the status line and questions L, 31 and the roadmap. |
+| 2026-12-25 | **Draft 14:** rebuilt the Edition 1 story (new file `STORY_EDITION1.md`, section 6 rewritten): unpaid bill and market crash, data-centre access, Boro Shaheb, the tower, paths that spread and close, the five Chairs, a six-year epilogue. Removed the Freedom meter and retirement attempts. No watcher hint in Edition 1. |

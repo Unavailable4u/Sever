@@ -75,6 +75,9 @@ Goal: beats 1 to 5 run from Timeline and Cinemachine. The player's punch, the wa
 - [ ] **T-122 Camera and timing:** this is T-118b to T-118e above (cuts, close-up, slow motion at impact)
 
 ## Backlog
+- [ ] Review `docs/STORY_EDITION1.md` and mark what you approve.
+- [ ] Rework Chapter 1 (`GamePlan.md` section 6B) to fit the new Edition 1.
+- [ ] Design the fighting system from "Game systems this story needs" in `STORY_EDITION1.md`.
 - Guided Day scenes 2 to 11 (the purse, the long way, the buyer, the checkpoint, the wetlands, the tail, the wash, the workshop, the control room, dinner and sleep)
 - The cold-open wake-up and pool jump (first person), then the rewind
 - Raaid game model (22): concept art to Blender to Unity (see `GamePlan.md`, section 13, Character pipeline)

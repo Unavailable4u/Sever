@@ -2,6 +2,15 @@
 
 Newest entries first. One entry per work session: what we did, what we learned, what is next.
 
+## 2026-12-25: Edition 1 story rewrite (patch 30)
+**Done**
+- Rebuilt the story of Sever: 0.E with the owner: new file `STORY_EDITION1.md` (missions, branching paths, five world Chairs, epilogue, game systems).
+- `GamePlan.md` Draft 14: new section 6, and the parts that no longer fit were updated (character drive, cold open, Guided Day, mission example, foreshadowing, reveals). Decisions D-036 to D-043.
+- Docs only. No code or scenes changed.
+
+**Next**
+- Owner reviews the story. Then rework Chapter 1 (section 6B), which still follows the old Edition 1 in places.
+
 ## 2026-12-05 (night): Thief's face axis from the live pose, less splash (patch 29)
 **Done**
 - Owner's brief after playing patch 28: the rain splashes too much, and the thief's head still goes the opposite way from the lens, every time.
