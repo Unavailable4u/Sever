@@ -52,6 +52,8 @@ Goal: replace the capsules with a mannequin and real animations, then judge how 
 - [ ] **T-116 Sound:** rain, footsteps, the hit, a blood splash for the kill ending
 - [ ] **T-117 Playtest the feel:** play five times, write what feels good and bad in `DEVLOG.md` (this is T-111)
 
+- [ ] **T-126 Patch 31 (Mixamo walk and run, hoodie):** written, not yet run in Unity. Owner to build the alley and report foot sliding, hoodie clipping and hand position
+
 ## Phase 1c: The alley as a Timeline (D-020)
 Goal: beats 1 to 5 run from Timeline and Cinemachine. The player's punch, the warning, kill or spare and the endings stay in C#.
 

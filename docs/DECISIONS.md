@@ -47,6 +47,7 @@ Do not reopen a decision without a reason. Add a new row when something is decid
 | D-041 | 2026-12-25 | **Act 1**: market crash, heavy fighting, gangs lured into a tower rigged the night before, cable jump and blast, silent hunt | Owner's choice |
 | D-042 | 2026-12-25 | Story paths **spread, then close to one ending**, with many small forks | Owner's choice |
 | D-043 | 2026-12-25 | **No hint in Sever: 0.E that someone is listening** (owner will add it in the 2nd edition). It ends with an epilogue for the sequel | Owner's choice |
+| D-044 | 2026-12-26 | Raaid walks and the thief runs with **Mixamo clips** through Animator Override Controllers. Raaid wears a **black hoodie built by code** from his body mesh, hands in the pocket while walking. Amends D-019 for these two clips | Owner's choice. No new model needed |
 
 ## Pending
 - Camera in the cold-open wake-up scene (question 26). The alley itself is settled, see D-014.

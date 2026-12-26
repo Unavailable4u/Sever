@@ -2,6 +2,21 @@
 
 Newest entries first. One entry per work session: what we did, what we learned, what is next.
 
+## 2026-12-26: Mixamo walk and run, black hoodie (patch 31)
+**Done**
+- Moved the two new Mixamo files to `Assets/ThirdParty/Mixamo/Animations/` as `Anim_Raaid_Walk.fbx` and `Anim_Thief_Run.fbx`.
+- `AlleyMixamo` (new): sets them to Humanoid and swaps one clip per person with Animator Override Controllers.
+- `RaaidHoodie` (new): builds a black hoodie with pocket and hood from Raaid's body mesh and hides the skin under it.
+- `PocketHands` (new): holds his hands in the pocket while he walks. The director takes them out at the bump.
+- Rain no longer makes the hoodie shiny.
+
+**Learned**
+- The FBX files could not be downloaded by the assistant (Git LFS). Their sizes match animation-only files.
+- Compile-checked (new scripts only) with a Unity stand-in and the hoodie run on a test body. Not run in Unity.
+
+**Next**
+- Owner builds the alley and reports: walk, run, hoodie shape, hands, any red Console text.
+
 ## 2026-12-25: Edition 1 story rewrite (patch 30)
 **Done**
 - Rebuilt the story of Sever: 0.E with the owner: new file `STORY_EDITION1.md` (missions, branching paths, five world Chairs, epilogue, game systems).

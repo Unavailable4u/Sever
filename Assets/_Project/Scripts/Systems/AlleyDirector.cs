@@ -344,6 +344,7 @@ namespace ApexSingularity.Systems
                 cameraRig.CutTo(CutsceneCamera.Shot.ThirdPerson, 0f);
             }
             raaidWalk = StartCoroutine(WalkRaaid());
+            SetHandsInPocket(true, true);
 
             // The purse is in her right hand from the first frame (patch 26). The thief is already hiding: crouched in the doorway.
             HoldPurse(woman);
@@ -444,6 +445,8 @@ namespace ApexSingularity.Systems
             }
             ReleaseHeadTurn(thief);
 
+            SetHandsInPocket(false, false); // the bump: out come his hands
+
             // The camera moves into Raaid's eyes at the moment of the bump and stays there until he stands up again.
             ShowFirstPerson();
             if (cameraRig != null) cameraRig.Shake(shakeStrength * 0.4f, 0.15f);
@@ -504,6 +507,13 @@ namespace ApexSingularity.Systems
             thiefReactions.Begin(ThiefReactions.Mode.Dazed);
             thiefPleading = true;
             ThiefSpeaks();
+        }
+
+        // Raaid's hands in his hoodie pocket (patch 31). Does nothing if he has no hoodie.
+        private void SetHandsInPocket(bool inPocket, bool instantly)
+        {
+            PocketHands hands = raaid.GetComponent<PocketHands>();
+            if (hands != null) hands.SetInPocket(inPocket, instantly);
         }
 
         // Raaid walks straight ahead (the way he faces) until the bump stops this coroutine.

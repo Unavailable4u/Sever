@@ -371,6 +371,7 @@ namespace ApexSingularity.Core
                 {
                     Material material = materials[m];
                     if (material == null) continue;
+                    if (material.name.StartsWith("M_RaaidHoodie")) continue; // cloth does not shine like wet skin
                     if (material.HasProperty("_Smoothness")) material.SetFloat("_Smoothness", Mathf.Max(material.GetFloat("_Smoothness"), smoothness));
                     else if (material.HasProperty("_Glossiness")) material.SetFloat("_Glossiness", Mathf.Max(material.GetFloat("_Glossiness"), smoothness));
                 }

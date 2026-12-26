@@ -124,6 +124,7 @@ namespace ApexSingularity.EditorTools
             UnityEngine.Object.DestroyImmediate(raaid.GetComponent<CapsuleCollider>());
 
             // The mannequin stands on the ground (his root is at waist height, 1.05 m up).
+            RaaidHoodie.MakeReadable(MaleModelPath); // the hoodie is cut from his body mesh (patch 31)
             GameObject raaidBody = MakeMannequin(MaleModelPath, raaid.transform, 1.85f, null, mannequinController);
             if (raaidBody != null)
             {
@@ -139,6 +140,10 @@ namespace ApexSingularity.EditorTools
                 // spine bend of LocomotionAnimator is switched off for him. The arm still aims at the thief's face.
                 raaidBody.AddComponent<SeatPunchPose>();
                 raaidAnimation.seatPunchBendDegrees = 0f;
+
+                // Patch 31: the black hoodie with his hands in its pocket, and his own walk from Mixamo.
+                RaaidHoodie.Dress(raaid, raaidBody);
+                AlleyMixamo.UseRaaidWalk(raaidBody, mannequinController);
             }
             else
             {
@@ -153,6 +158,7 @@ namespace ApexSingularity.EditorTools
             Transform thief = MakeCapsuleCharacter("Thief_Placeholder", MaleModelPath, true, thiefMat, markerMat, 0.9f, new Vector3(-2.1f, 0f, 7.6f), 0f, characters, mannequinController);
             // Lets him squirm, snap his head at each punch and go still after the last one. Idle until the director wakes it.
             thief.gameObject.AddComponent<ThiefReactions>();
+            AlleyMixamo.UseThiefRun(thief, mannequinController); // patch 31: his own run from Mixamo
 
             // Her purse: the pink quilted clutch from the owner's design (patch 26, AlleyPurse). The director puts it into her right hand
             // when the scene starts (so it follows her arm while she walks), and into the thief's hand when he snatches it.
